@@ -1,4 +1,5 @@
 # Java Decouple
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.souravsuvarna/javadecouple.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.souravsuvarna/javadecouple)
 
 A lightweight and dependency-free Java configuration library inspired by **python-decouple**.  
 It helps you cleanly separate configuration from code using **`.env` files** and **environment variables**.
@@ -18,8 +19,23 @@ It helps you cleanly separate configuration from code using **`.env` files** and
 ---
 
 ##  Installation
+JavaDecouple is available on [Maven Central](https://central.sonatype.com/artifact/io.github.souravsuvarna/javadecouple).
 
->  *Note:* The library isn’t yet published on Maven Central.
+Add the dependency to your project:
+
+### 🧩 Maven
+```xml
+<dependency>
+    <groupId>io.github.souravsuvarna</groupId>
+    <artifactId>javadecouple</artifactId>
+    <version>1.0.0</version>
+</dependency>
+```
+
+### 🧩 Gradle
+```groovy
+implementation("io.github.souravsuvarna:javadecouple:1.0.0")
+```
 
 ## Usage
 1. Create a `.env` file in your project root:
